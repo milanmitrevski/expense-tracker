@@ -1,12 +1,16 @@
 export const API_URL = 'http://localhost:5001/api/expenses';
 
 export async function getExpenses() {
-  const res = await fetch(API_URL);
-  const data = await res.json();
+  try {
+    const res = await fetch(API_URL);
+    const data = await res.json();
 
-  if (!res.ok) throw Error('Failed getting expenses.');
+    if (!res.ok) throw Error();
 
-  return data;
+    return data;
+  } catch {
+    throw Error('Failed getting expenses.');
+  }
 }
 
 export async function deleteExpense(id) {
