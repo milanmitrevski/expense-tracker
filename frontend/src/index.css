@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+index.html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  padding: 1rem 1rem;
+  background-color: peachpuff;
+}
+
+.main-head {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  border-bottom: 4px solid blue;
+}
+
+.main-head button {
+  border: 2px solid blue;
+  padding: 7px 7px;
+  border-radius: 5px;
+  background-color: blue;
+  color: white;
+  font-size: large;
+  cursor: pointer;
+}
+
+h2 {
+  color: blue;
+}
+
+h3 {
+  color: blue;
+}
+
+.summary {
+  text-align: center;
+}
+
+.summary-view {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 3rem;
+}
+
+.addNew {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding-bottom: 1rem;
+}
+
+.modal {
+  border-radius: 6px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 1rem;
+  background-color: skyblue;
+}
+
+.modal::backdrop {
+  background-color: rgba(0, 0, 0, 0.55);
+}
+
+.icon {
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: blue;
+}
+
+.addForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.chart-container {
+  border: 3px solid blue;
+  border-radius: 6px;
+  padding: 1rem 1rem;
+}
+
+.addForm input {
+  padding: 6px 6px;
+  border-radius: 6px;
+}
+
+.options {
+  margin-top: 0.5rem;
+}
+
+.radio-inputs {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.radio-inputs input {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+.radio-input {
+  padding-right: 8px;
+}
+
+.addBtns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  padding-top: 1rem;
+}
+
+.addBtns button {
+  padding: 5px 5px;
+  border: 2px solid blue;
+  padding: 7px 7px;
+  border-radius: 5px;
+  background-color: blue;
+  color: white;
+  font-size: medium;
+  cursor: pointer;
+}
+
+.balance {
+  border: 3px solid blue;
+  border-radius: 6px;
+  padding: 1rem 1rem;
+}
+
+.balanceTotal {
+  margin-bottom: 2rem;
+}
+
+.income {
+  margin-bottom: 1.5rem;
+}
+
+.expense-items {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 4rem;
+}
+
+.transac-title {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.transac-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 50rem;
+}
+
+.tansac-item {
+  border: 2px solid blue;
+  border-radius: 6px;
+  padding: 4px 4px;
+  width: 8rem;
+  background-color: #1ae821;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.expen {
+  background-color: #fa2e57;
+}
+
+.close-btn {
+  color: black;
+  font-size: larger;
+  padding: 1px 1px;
+  border-radius: 4px;
+  cursor: pointer;
+}
